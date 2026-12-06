@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sponsorship</title>
+    <style>
+      body {
+        margin: 0;
+        background-color: white;
+      }
+
+      .container {
+        width: 700px;
+        margin: 10px auto;
+        border: 1px solid #ddd;
+        background-color: #f9f9f9;
+      }
+
+      .header {
+        background-color: #82c6eb;
+        color: white;
+        padding: 25px;
+        font-size: 25px;
+        font-weight: bold;
+      }
+
+      .content {
+        padding: 15px 23px;
+      }
+
+      h5 {
+        color: #100339;
+        margin: 5px 0 12px;
+      }
+
+      table {
+        width: 100%;
+      }
+
+      td {
+        padding: 3px 0;
+      }
+
+      label {
+        color: gray;
+        font-size: 10px;
+      }
+
+      input[type="text"],
+      input[type="number"],
+      input[type="email"] {
+        width: 95%;
+        height: 21px;
+        box-sizing: border-box;
+      }
+
+      select {
+        width: 95%;
+        height: 23px;
+      }
+
+      .line {
+        border-bottom: 1px dashed #ccc;
+        margin: 8px 0;
+      }
+
+      .footer {
+        background-color: #82c6eb;
+        padding: 6px 27px;
+      }
+
+      input[type="submit"] {
+        background-color: #d8ddf9;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">KIND DROP</div>
+      <div class="content">
+        <form id="ITI" method="post">
+          <span class="icon"
+            ><img src="./Pictures/organization.png" alt="org" width="30"
+          /></span>
+          <h5>Non-Profit Organization</h5>
+          <table>
+            <tr>
+              <td>
+                <label>Name:</label><br />
+                <input type="text" name="organization_name" />
+              </td>
+              <td>
+                <label>Phone number:</label><br />
+                <input type="number" name="organization_phone" />
+              </td>
+            </tr>
+            <tr>
+              <td colspan="3">
+                <label>Street address:</label><br />
+                <input
+                  type="text"
+                  name="organization_address"
+                  style="width: 98%"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <label>City:</label><br />
+                <input type="text" name="organization_city" />
+              </td>
+              <td>
+                <label>State:</label><br />
+                <input type="text" name="organization_state" />
+              </td>
+              <td>
+                <label>Zip code:</label><br />
+                <input type="text" name="organization_zip" />
+              </td>
+            </tr>
+          </table>
+          <div class="line"></div>
+          <span class="icon"
+            ><img src="./Pictures/sponsor.png" alt="sponsor" width="30"
+          /></span>
+          <h5>Sponsor Contact Information</h5>
+          <table>
+            <tr>
+              <td>
+                <label>First name:</label><br />
+                <input type="text" name="first_name" />
+              </td>
+              <td>
+                <label>Last name:</label><br />
+                <input type="text" name="last_name" />
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <label>Phone number:</label><br />
+                <input type="number" name="phone" />
+              </td>
+              <td>
+                <label>Email address:</label><br />
+                <input type="email" name="email" />
+              </td>
+            </tr>
+            <tr>
+              <td colspan="3">
+                <label>Street address:</label><br />
+                <input type="text" name="address" style="width: 98%" />
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <label>City:</label><br />
+                <input type="text" name="city" />
+              </td>
+              <td>
+                <label>State:</label><br />
+                <input type="text" name="state" />
+              </td>
+              <td>
+                <label>Zip code:</label><br />
+                <input type="text" name="zip" />
+              </td>
+            </tr>
+          </table>
+          <div class="line"></div>
+          <span class="icon"
+            ><img src="./Pictures/money.png" alt="money" width="30"
+          /></span>
+          <h5>Donation Information</h5>
+          <table>
+            <tr>
+              <td>
+                <label>Donation amount:</label><br />
+                <select name="donation">
+                  <option value=""></option>
+                  <option value="50">50</option>
+                  <option value="100">100</option>
+                  <option value="200">200</option>
+                  <option value="500">500</option>
+                </select>
+              </td>
+              <td>
+                <label>Payment method:</label><br />
+                <select name="payment">
+                  <option value=""></option>
+                  <option value="credit">Credit Card</option>
+                  <option value="cash">Cash</option>
+                </select>
+              </td>
+            </tr>
+          </table>
+        </form>
+      </div>
+      <div class="footer">
+        <input type="submit" value="Submit" form="ITI" />
+      </div>
+    </div>
+  </body>
+</html>
